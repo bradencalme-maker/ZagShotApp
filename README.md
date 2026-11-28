@@ -1,21 +1,28 @@
 # ZagShot
 
-## What It Does
+ZagShot is a Kotlin Android app that helps Gonzaga University students explore campus through daily photo challenges. Each prompt gives students a reason to visit a landmark, find a new spot, or check out a campus activity.
 
-ZagShot gives Gonzaga students a new photo challenge each day based on a location, landmark, event, or activity on campus. Users take a photo to complete the challenge and save their memories over time.
+## Features
 
-## Why It's Useful
+- **Daily challenge** displays the prompt scheduled for the current date.
+- **Hints** let students reveal a clue when they need help with a challenge.
+- **Calendar and photo history** let students browse past dates and revisit saved photos.
+- **Map view** displays the location associated with a photo entry using Google Maps.
 
-ZagShot encourages students to explore campus, discover new places, and participate in Gonzaga events. The app also gives students a fun way to create and save memories throughout their time at Gonzaga.
+## Run locally
 
-## Getting Started
+1. Open the repository root in Android Studio.
+2. Install Android SDK 37 through SDK Manager and sync the Gradle project. The Gradle wrapper is included, and the project configures Java 25 for the Gradle daemon.
+3. Select the `app` run configuration and launch it on an Android emulator or device running API 24 or later. Use a device or emulator with Google Play services to try the map.
 
-Download and install the ZagShot app, then open it and complete the daily challenge. Use the hint, camera, calendar, and other features to explore and track your progress.
+Prompts are tied to specific dates in the bundled data. If today has no prompt, use the in-app calendar to browse the bundled photo history.
 
-## Getting Help
+## Project structure
 
-For questions, issues, or suggestions, users can open an issue in this GitHub repository. Contributors can also use GitHub Issues to report bugs or request new features.
+- [Kotlin source](app/src/main/java/com/zybooks/zagshot/) contains the challenge, hint, calendar, settings, and date-detail screens.
+- [Bundled assets](app/src/main/assets/) contain the dated prompts and sample photo history.
+- [Android layouts](app/src/main/res/layout/) define the app screens.
 
 ## Contributors
 
-ZagShot is maintained by **TooMuchCreativeFreedom**, with contributions from **Braden Calme and Aiden Munger**.
+ZagShot is a team project maintained by **TooMuchCreativeFreedom**, with contributions from **Braden Calme** and **Aiden Munger**.
